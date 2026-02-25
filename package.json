@@ -1,0 +1,21 @@
+{
+  "name": "bun-api",
+  "module": "index.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.js",
+    "dev": "bun --watch run index.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@cerebras/cerebras_cloud_sdk": "^1.64.1",
+    "groq-sdk": "^0.37.0",
+    "openai": "^6.25.0"
+  }
+}
