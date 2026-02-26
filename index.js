@@ -2,16 +2,25 @@
 
 import { cerebrasService } from './services/cerebras'
 import { groqService } from './services/groq'
-import { QwenService, ZAIService, GemmaService } from './services/openRouter'
+import {
+  QwenService,
+  ZAIService,
+  Gemma4BService,
+  Gemma12BService,
+  DeepseekService,
+  ClaudeService,
+} from './services/openRouter'
 
 const services = [
   groqService,
   cerebrasService,
   ZAIService,
+  ClaudeService,
+  Gemma4BService,
+  DeepseekService,
   QwenService,
-  GemmaService,
+  Gemma12BService,
 ]
-// const services = [GemmaService]
 
 let currentServiceIndex = 0
 
