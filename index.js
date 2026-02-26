@@ -75,9 +75,9 @@ const server = Bun.serve({
 
   <script>
     const promptInput = document.querySelector('#prompt');
-    let responseText = '';
-    
+
     async function sendChat() {
+      let responseText = '';
       const outputDiv = document.querySelector('#output');
       const text = promptInput.value;
 
